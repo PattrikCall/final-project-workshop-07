@@ -17,6 +17,7 @@ body {
 .navbar .nav-link {
   color: #ffffff;
   font-size: 1.15rem;
+  border-radius: 6px;
 }
 .navbar .nav-link:hover,
 .navbar .navbar-brand:hover {
@@ -87,7 +88,7 @@ main {
 }
 .nav-link:hover {
   background-color: #f0f0f0;
-  border-radius: 6px;
+
 }
 h1 {
   letter-spacing: -0.5px;
